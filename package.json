@@ -1,0 +1,6 @@
+{
+  "name": "yibso-tarot",
+  "private": true,
+  "description": "ให้ยิปโซทำนาย — เว็บดูดวงไพ่ทาโรต์",
+  "engines": { "node": ">=20" }
+}
